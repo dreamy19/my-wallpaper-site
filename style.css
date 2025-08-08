@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  padding: 20px;
+  background-color: #333;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.wallpaper {
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: white;
+  border-radius: 10px;
+  width: 250px;
+}
+
+.wallpaper img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.wallpaper a {
+  display: block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: white;
+  background: #007BFF;
+  padding: 8px;
+  border-radius: 5px;
+}
