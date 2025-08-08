@@ -1,46 +1,38 @@
+/* Reset and body */
 body {
-  font-family: Arial, sans-serif;
-  text-align: center;
-  background-color: #f9f9f9;
   margin: 0;
   padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f0f0;
 }
 
-h1 {
-  padding: 20px;
-  background-color: #333;
-  color: white;
-  margin-bottom: 30px;
-}
-
+/* Gallery layout */
 .gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
-  padding: 0 20px;
+  padding: 30px;
 }
 
-.wallpaper {
-  border: 1px solid #ccc;
-  padding: 10px;
-  background: white;
-  border-radius: 10px;
-  width: 250px;
-}
-
-.wallpaper img {
+/* Image style */
+.gallery img {
   width: 100%;
   height: auto;
-  border-radius: 8px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
 }
 
-.wallpaper a {
-  display: block;
-  margin-top: 10px;
-  text-decoration: none;
-  color: white;
-  background: #007BFF;
-  padding: 8px;
-  border-radius: 5px;
+/* Hover effect on image */
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Optional: Responsive text center */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
 }
